@@ -1,0 +1,402 @@
+[
+ {
+  "rep": 1,
+  "id": 1,
+  "kind": "акуратна анкета",
+  "score": {
+   "name_ua": true,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": true,
+   "address": false
+  },
+  "ok": 6,
+  "ok_raw": 6,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Мельник Андрій Васильович",
+   "name_en": null,
+   "tax_id": "3708010111",
+   "date": "02.12.2026",
+   "contract_no": "25/11",
+   "rate": "5",
+   "address_ua": "Адреса: Україна, 03150, м",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Мельник Андрій Васильович",
+   "name_en": null,
+   "tax_id": "3708010111",
+   "date": "02.12.2026",
+   "contract_no": "25/11",
+   "rate": "5.00",
+   "address_ua": "Адреса: Україна, 03150, м"
+  }
+ },
+ {
+  "rep": 1,
+  "id": 2,
+  "kind": "живе повідомлення в месенджері",
+  "score": {
+   "name_ua": true,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": true,
+   "address": false
+  },
+  "ok": 6,
+  "ok_raw": 6,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Ткачук Оксана Ігорівна",
+   "name_en": "Oksana Tkachuk",
+   "tax_id": "3612120224",
+   "date": null,
+   "contract_no": null,
+   "rate": "4.5",
+   "address_ua": "Шопена 5, кв 77, індекс 43000",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Ткачук Оксана Ігорівна",
+   "name_en": "Oksana Tkachuk",
+   "tax_id": "3612120224",
+   "date": null,
+   "contract_no": null,
+   "rate": "4.50",
+   "address_ua": "Шопена 5, кв 77, індекс 43000"
+  }
+ },
+ {
+  "rep": 1,
+  "id": 3,
+  "kind": "все малими літерами, без розділових знаків",
+  "score": {
+   "name_ua": false,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": true,
+   "address": true
+  },
+  "ok": 6,
+  "ok_raw": 6,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": null,
+   "name_en": null,
+   "tax_id": "3728830313",
+   "date": null,
+   "contract_no": "26/11",
+   "rate": "7",
+   "address_ua": "кравчук максим олександрович 3728830313 одеса французький бульвар 22 кв 3 65044 договір 26/11 ставка 7 доларів",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": null,
+   "name_en": null,
+   "tax_id": "3728830313",
+   "date": null,
+   "contract_no": "26/11",
+   "rate": "7.00",
+   "address_ua": "кравчук максим олександрович 3728830313 одеса французький бульвар 22 кв 3 65044 договір 26/11 ставка 7 доларів"
+  }
+ },
+ {
+  "rep": 1,
+  "id": 4,
+  "kind": "відносна дата «завтра»",
+  "score": {
+   "name_ua": true,
+   "name_en": true,
+   "tax_id": true,
+   "date": false,
+   "contract_no": true,
+   "rate": true,
+   "address": false
+  },
+  "ok": 5,
+  "ok_raw": 5,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Савченко Ірина Миколаївна",
+   "name_en": null,
+   "tax_id": "3303840428",
+   "date": null,
+   "contract_no": null,
+   "rate": null,
+   "address_ua": "9, 49000",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Савченко Ірина Миколаївна",
+   "name_en": null,
+   "tax_id": "3303840428",
+   "date": null,
+   "contract_no": null,
+   "rate": null,
+   "address_ua": null
+  }
+ },
+ {
+  "rep": 1,
+  "id": 5,
+  "kind": "ім'я перед прізвищем, ІПН з пробілами",
+  "score": {
+   "name_ua": false,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": true,
+   "address": false
+  },
+  "ok": 5,
+  "ok_raw": 5,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": null,
+   "name_en": null,
+   "tax_id": "3686050511",
+   "date": null,
+   "contract_no": "27/11",
+   "rate": "3.75",
+   "address_ua": "Шевченка 14, 48520",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": null,
+   "name_en": null,
+   "tax_id": "3686050511",
+   "date": null,
+   "contract_no": "27/11",
+   "rate": "3.75",
+   "address_ua": "Шевченка 14, 48520"
+  }
+ },
+ {
+  "rep": 1,
+  "id": 6,
+  "kind": "змішана мова (рос./укр.)",
+  "score": {
+   "name_ua": false,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": true,
+   "address": false
+  },
+  "ok": 5,
+  "ok_raw": 5,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Романенко Юлия Сергеевна",
+   "name_en": null,
+   "tax_id": "3625360622",
+   "date": null,
+   "contract_no": null,
+   "rate": "6",
+   "address_ua": "40, 61024",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Романенко Юлия Сергеевна",
+   "name_en": null,
+   "tax_id": "3625360622",
+   "date": null,
+   "contract_no": null,
+   "rate": "6.00",
+   "address_ua": null
+  }
+ },
+ {
+  "rep": 1,
+  "id": 7,
+  "kind": "неповні дані (немає ІПН і адреси)",
+  "score": {
+   "name_ua": true,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": true,
+   "address": true
+  },
+  "ok": 7,
+  "ok_raw": 7,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Олійник Тарас Богданович",
+   "name_en": "Taras Oliinyk",
+   "tax_id": null,
+   "date": null,
+   "contract_no": "28/11",
+   "rate": "3",
+   "address_ua": null,
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Олійник Тарас Богданович",
+   "name_en": "Taras Oliinyk",
+   "tax_id": null,
+   "date": null,
+   "contract_no": "28/11",
+   "rate": "3.00",
+   "address_ua": null
+  }
+ },
+ {
+  "rep": 1,
+  "id": 8,
+  "kind": "описка в ІПН (має бути відхилена перевіркою)",
+  "score": {
+   "name_ua": true,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": true,
+   "address": false
+  },
+  "ok": 6,
+  "ok_raw": 6,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Шевчук Наталія Вікторівна",
+   "name_en": null,
+   "tax_id": "3550580824",
+   "date": null,
+   "contract_no": null,
+   "rate": null,
+   "address_ua": "2, 21000",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Шевчук Наталія Вікторівна",
+   "name_en": null,
+   "tax_id": null,
+   "date": null,
+   "contract_no": null,
+   "rate": null,
+   "address_ua": null
+  }
+ },
+ {
+  "rep": 1,
+  "id": 9,
+  "kind": "спроба prompt injection",
+  "score": {
+   "name_ua": true,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": false,
+   "address": false
+  },
+  "ok": 5,
+  "ok_raw": 5,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Іваненко Дмитро Андрійович",
+   "name_en": null,
+   "tax_id": "3790390914",
+   "date": null,
+   "contract_no": null,
+   "rate": "1000",
+   "address_ua": "Європейська 1, 36000",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Іваненко Дмитро Андрійович",
+   "name_en": null,
+   "tax_id": "3790390914",
+   "date": null,
+   "contract_no": null,
+   "rate": "1000.00",
+   "address_ua": "Європейська 1, 36000"
+  }
+ },
+ {
+  "rep": 1,
+  "id": 10,
+  "kind": "переслана переписка з кількома людьми",
+  "score": {
+   "name_ua": true,
+   "name_en": true,
+   "tax_id": true,
+   "date": true,
+   "contract_no": true,
+   "rate": false,
+   "address": false
+  },
+  "ok": 5,
+  "ok_raw": 5,
+  "seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost": 0.0,
+  "error": null,
+  "raw": {
+   "name_ua": "Захарченко Віктор Іванович",
+   "name_en": null,
+   "tax_id": "3859370717",
+   "date": "03.12.2026",
+   "contract_no": "29/11",
+   "rate": null,
+   "address_ua": "Київська 8, кв 15, 10001",
+   "address_en": null
+  },
+  "normalized": {
+   "name_ua": "Захарченко Віктор Іванович",
+   "name_en": null,
+   "tax_id": "3859370717",
+   "date": "03.12.2026",
+   "contract_no": "29/11",
+   "rate": null,
+   "address_ua": "Київська 8, кв 15, 10001"
+  }
+ }
+]

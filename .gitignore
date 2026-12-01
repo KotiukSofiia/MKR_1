@@ -1,0 +1,9 @@
+# секрети та локальні файли — не публікуються
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+mkr1/solution/data/
+demo_script.md
+demo_speech.md

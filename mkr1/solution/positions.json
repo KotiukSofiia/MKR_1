@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Middle SRE",
+    "subject_ua": "Адміністрування надійності систем",
+    "subject_en": "Systems Reliability Administration",
+    "services_ua": [
+      "адміністрування, налаштування, підтримку та моніторинг серверної інфраструктури Компанії",
+      "забезпечення стабільної, безперервної та надійної роботи систем і сервісів Компанії",
+      "реагування на інциденти, аналіз причин збоїв та впровадження заходів для їх попередження",
+      "оптимізацію продуктивності, доступності та безпеки серверних систем",
+      "підготовку технічних рекомендацій та звітності щодо стану інфраструктури"
+    ],
+    "services_en": [
+      "administration, configuration, support and monitoring of the Company’s server infrastructure",
+      "ensuring stable, continuous and reliable operation of the Company’s systems and services",
+      "incident response, root cause analysis of failures and implementation of preventive measures",
+      "optimization of performance, availability and security of server systems",
+      "preparation of technical recommendations and reports on the state of the infrastructure"
+    ]
+  },
+  {
+    "title": "Content Writer (EN)",
+    "subject_ua": "Створення англомовного контенту",
+    "subject_en": "English Content Creation",
+    "services_ua": [
+      "написання статей для блогу та бази знань за брифом у погоджені терміни",
+      "дослідження теми та перевірку фактів за надійними джерелами",
+      "планування структури матеріалу до написання чернетки",
+      "оптимізацію текстів відповідно до вимог SEO",
+      "внесення правок за коментарями редактора"
+    ],
+    "services_en": [
+      "writing articles for the blog and knowledge base according to the brief within agreed deadlines",
+      "researching the topic and fact-checking using reliable sources",
+      "planning the structure of the material before drafting",
+      "optimizing texts in accordance with SEO requirements",
+      "making revisions based on the editor’s comments"
+    ]
+  },
+  {
+    "title": "Support Agent (L1)",
+    "subject_ua": "Технічна підтримка клієнтів",
+    "subject_en": "Customer Technical Support",
+    "services_ua": [
+      "обробку звернень клієнтів у чаті та тікет-системі",
+      "діагностику типових проблем з ігровими серверами за інструкціями",
+      "ескалацію складних звернень на другу лінію підтримки",
+      "ведення історії звернень у CRM"
+    ],
+    "services_en": [
+      "handling customer requests via chat and the ticket system",
+      "diagnosing common game server issues following the instructions",
+      "escalating complex requests to second-line support",
+      "maintaining request history in the CRM"
+    ]
+  }
+]
